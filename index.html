@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NeonGear</title>
+
+  <!-- ✅ CSS correcto -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Topbar -->
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <!-- ✅ Logo correcto: cambia el nombre si tu archivo se llama diferente -->
+        <img class="logoImg" src="./assets/logo.jpg" alt="NeonGear Logo" />
+        <span>NeonGear</span>
+      </div>
+
+      <nav>
+        <a href="#teclados">Teclados</a>
+        <a href="#mouses">Mouses</a>
+        <a href="#audifonos">Audífonos</a>
+        <a href="#mousepads">Mousepads</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="heroCard">
+      <div class="heroMain">
+        <div class="pill"><span class="dot"></span> Equipamiento competitivo</div>
+        <h1>Arma tu setup gamer profesional</h1>
+        <p class="sub">
+          Periféricos seleccionados para esports y alto rendimiento.
+          Los productos se cargan directamente desde MongoDB (API).
+        </p>
+
+        <div class="heroCTA">
+          <a class="btn btnPrimary" href="#catalogo">Ver productos</a>
+          <a class="btn" href="#contacto">Contacto</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>Misión</h3>
+      <p>Ofrecer periféricos gamer de alto nivel con una experiencia clara, rápida y segura.</p>
+      <h3>Visión</h3>
+      <p>Ser la tienda favorita para jugadores competitivos, con catálogo actualizado desde base de datos.</p>
+    </div>
+  </section>
+
+  <!-- ✅ Catálogo general (todas las cards) -->
+  <section id="catalogo">
+    <div class="sectionHeader">
+      <h2>Catálogo</h2>
+      <span id="statusText">Listo.</span>
+    </div>
+
+    <!-- ✅ ESTE ID ES CLAVE para que no salga el error "No existe productsGrid" -->
+    <div class="grid" id="productsGrid"></div>
+  </section>
+
+  <!-- ✅ Secciones por categoría (también muestran cards filtradas) -->
+  <section id="teclados">
+    <div class="sectionHeader">
+      <h2>Teclados gamer</h2>
+      <span id="status-teclados">Cargando...</span>
+    </div>
+    <div class="grid" id="grid-teclados"></div>
+  </section>
+
+  <section id="mouses">
+    <div class="sectionHeader">
+      <h2>Mouses gamer</h2>
+      <span id="status-mouses">Cargando...</span>
+    </div>
+    <div class="grid" id="grid-mouses"></div>
+  </section>
+
+  <section id="audifonos">
+    <div class="sectionHeader">
+      <h2>Audífonos gamer</h2>
+      <span id="status-audifonos">Cargando...</span>
+    </div>
+    <div class="grid" id="grid-audifonos"></div>
+  </section>
+
+  <section id="mousepads">
+    <div class="sectionHeader">
+      <h2>Mousepads</h2>
+      <span id="status-mousepads">Cargando...</span>
+    </div>
+    <div class="grid" id="grid-mousepads"></div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="contact">
+    <div class="panel">
+      <h3>Soporte y ventas</h3>
+      <p>¿Dudas o pedidos? Escríbenos y te respondemos lo antes posible.</p>
+    </div>
+
+    <div class="panel">
+      <h3>Contacto</h3>
+      <form>
+        <input type="text" placeholder="Nombre" />
+        <input type="email" placeholder="Correo" />
+        <textarea placeholder="Mensaje"></textarea>
+        <button class="send" type="button">Enviar</button>
+      </form>
+      <div class="smallNote">Este formulario es demostrativo.</div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footerInner">
+      <div>© 2026 NeonGear</div>
+      <div class="footerSmall">Todos los derechos reservados</div>
+    </div>
+  </footer>
+
+  <!-- ✅ JS correcto -->
+  <script src="./app.js"></script>
+</body>
+</html>
